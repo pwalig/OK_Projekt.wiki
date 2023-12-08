@@ -24,5 +24,5 @@ knapsack-solver.exe [file path] [algorithm] [optional arguments]
   - dont-sort
 
 ### Brute Force - Optional arguments:
-- recursive
-- early
+- -recursive
+- -early
