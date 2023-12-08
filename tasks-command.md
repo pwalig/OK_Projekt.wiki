@@ -13,7 +13,16 @@ program call with `print` command:
 
 ## JSON File
 JSON file has to be written in specific notation:
-
+``` .json
+{
+    "commands" : [
+        {
+            "command" : "",
+            "args" : [ ]
+        }
+    ]
+}
+```
 
 ### Example JSON file
 ``` tasks.json
