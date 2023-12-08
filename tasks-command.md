@@ -12,7 +12,9 @@ program call with `print` command:
 `[file path]` - full path to .json file containing commands to be performed.
 
 ## JSON File
-JSON file has to be written in specific notation:
+JSON file has to be written in specific notation. As a list "commands" of JSON objects with fields:
+- "command" - name of the command see [commands](https://github.com/pwalig/OK_Projekt/wiki/commands)
+- "args"
 ``` .json
 {
     "commands" : [
