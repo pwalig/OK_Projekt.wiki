@@ -15,10 +15,14 @@ knapsack-solver.exe [file path] [algorithm] [optional arguments]
 - brute-force
 - branch-and-bound
 
-## Greedy - Optional arguments:
+### Greedy - Optional arguments:
 - -sort [sort mode], where [sort mode] can be:
   - value/weight
   - value
   - weight
   - random
   - dont-sort
+
+### Brute Force - Optional arguments:
+- recursive
+- early
