@@ -1,28 +1,31 @@
 # Solve
 
-knapsack-solver.exe [file path] [algorithm] [optional arguments]
+program call with `solve` command:
 
-## Positional Arguments:
-- [file path]
-- [algorithm]
+`./knapsack-solver.exe`  `solve`  `[file path]` `[algorithm]` `[optional arguments]`
+
+`[file path]` - full path to .json file containing problem
+
+`[algorithm]` - algorithm with which to solve the problem.
+
+Available algorithms:
+- `greedy`
+- `brute-force`
+- `branch-and-bound`
+
 
 ## Optional Arguments:
-- -p - prints solution on the command line
-- -o [file path] - saves solution in file specified in [file path]
-
-## Available algorithms
-- greedy
-- brute-force
-- branch-and-bound
+- `-p` - prints solution on the command line
+- `-o` `[file path]` - saves solution in file specified in `[file path]`
 
 ### Greedy - Optional arguments:
-- -sort [sort mode], where [sort mode] can be:
-  - value/weight
-  - value
-  - weight
-  - random
-  - dont-sort
+- `-sort` `[sort mode]`, where `[sort mode]` can be:
+  - `value/weight`
+  - `value`
+  - `weight`
+  - `random`
+  - `dont-sort`
 
 ### Brute Force - Optional arguments:
-- -recursive
-- -early
+- `-recursive`
+- `-early`
