@@ -1,9 +1,11 @@
 # Solve
 
+## Call
 program call with `solve` command:
 
 `./knapsack-solver.exe`  `solve`  `[file path]` `[algorithm]` `[optional arguments]`
 
+## Arguments
 `[file path]` - full path to .json file containing problem
 
 `[algorithm]` - algorithm with which to solve the problem.
