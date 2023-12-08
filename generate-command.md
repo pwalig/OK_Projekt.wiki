@@ -1,12 +1,14 @@
 # Generate
 
+### Call
 program call with `generate` command:
 
 `./knapsack-solver.exe`  `generate`  `[directory path]`  `[optional arguments]`
 
+### Arguments
 `[directory path]` - full path to .json file containing problem
 
-## Optional Arguments:
+### Optional Arguments:
 - `-batch` `[amount]` - use batch generate
 - `-isize` `[instance size]`
 - `-subk` `[sub knapsacks]`
