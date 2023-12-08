@@ -29,3 +29,9 @@ Available algorithms:
 ### Brute Force - Optional arguments:
 - `-recursive`
 - `-early`
+- `-order` - forces specific order of looking through the possible solutions, can be one of the following:
+  - `zero`
+  - `one`
+  - `unconstrained`
+  - `gray-code`
+  - `random`
