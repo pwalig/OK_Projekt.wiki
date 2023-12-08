@@ -1,7 +1,7 @@
 # Batch Solve
 
 ## Functionality
-Solves many knapsack problems at once with specified algorithm.
+Solves all knapsack problems located in `[directory path]` at once with specified `[algorithm]`.
 
 ## Call
 program call with `batch-solve` command:
