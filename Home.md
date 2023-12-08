@@ -1,9 +1,9 @@
 ## Welcome to the OK_Projekt wiki!
 
-Project aims to be a solver for multiple Knapsack Problem variants.
-
 > [!NOTE]
 > Wiki is under construction.
+
+Project aims to be a solver for multiple Knapsack Problem variants.
 
 ## Supported Problems
 - Multi dimentional knapsack problem, but items are given as a graph, where each vertex in the graph is an item to pack. The problem is to find either path, cycle or tree in this graph, that fits in the knapsack and has maximum value.
