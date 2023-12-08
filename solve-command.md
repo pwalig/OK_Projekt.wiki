@@ -32,6 +32,13 @@ Available algorithms:
 - `-order` - forces specific order of looking through the possible solutions, can be one of the following:
   - `zero`
   - `one`
-  - `unconstrained`
+  - `any`
   - `gray-code`
   - `random`
+
+### Branch and Bound - Optional arguments:
+- `-early` - checks item fit before DFS call, late by default
+- `-bf` - bounding function
+  - `dynamic`
+  - `continous`
+  - `none`
