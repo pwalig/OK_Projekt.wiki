@@ -1,4 +1,4 @@
-# Print
+# Tasks
 
 ## Functionality
 Performs commands written in .json file.
