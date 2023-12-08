@@ -28,9 +28,12 @@ program call with `generate` command:
 - `-` `[]`
 
 ## Example Output
-for program call like: `./knapsack-solver.exe`  `generate` `../tests/commands/batch1` `-isize` `18` `-subk` `1`  `-maxks`, `25` `-maxv` `10` `-maxw` `10` `-cd` `0.1`
+for following program call:
 
-                "-structure", "path"
+`./knapsack-solver.exe`  `generate` `./packaged_problem_0.json` `-isize` `18` `-subk` `1`  `-maxks`, `25` `-maxv` `10` `-maxw` `10` `-cd` `0.1` `-structure` `path`
+
+Program would respond by reating a file named `packaged_problem_0.json` in programs directory with following contents.
+
 ``` packaged_problem_0.json
 {
     "cycle_guarantee": "no-guarantees",
