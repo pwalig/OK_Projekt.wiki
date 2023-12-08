@@ -22,6 +22,3 @@ project in development
 
 ## Requirements
 - C++17 standard or more recent
-
-<!-- GitHub readme syntax:
-https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#headings -->
