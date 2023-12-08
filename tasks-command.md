@@ -13,7 +13,7 @@ program call with `print` command:
 
 ## JSON File
 JSON file has to be written in specific notation. As a list "commands" of JSON objects with fields:
-- "command" - name of the command see [commands](https://github.com/pwalig/OK_Projekt/wiki/commands)
+- "command"
 - "args"
 ``` .json
 {
@@ -25,6 +25,7 @@ JSON file has to be written in specific notation. As a list "commands" of JSON o
     ]
 }
 ```
+For specific commands and arguments see [commands](https://github.com/pwalig/OK_Projekt/wiki/commands).
 
 ### Example JSON file
 ``` tasks.json
