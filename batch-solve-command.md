@@ -2,9 +2,9 @@
 
 program call with `batch-solve` command:
 
-`./knapsack-solver.exe`  `batch-solve`  `[file path]` `[algorithm]` `[optional arguments]`
+`./knapsack-solver.exe`  `batch-solve`  `[directory path]` `[algorithm]` `[optional arguments]`
 
-`[file path]` - full path to folder containing *batch-info.json* file and *problems/* subfolder with .json problem files.
+`[directory path]` - full path to folder containing *batch-info.json* file and *problems/* subfolder with .json problem files.
 
 `[algorithm]` - algorithm with which to solve the problems.
 
@@ -13,10 +13,8 @@ Available algorithms:
 - `brute-force`
 - `branch-and-bound`
 
+Command will create subfolder with solutions as a subfolder in directory specified by `[directory path]`.
 
-## Optional Arguments:
-- `-p` - prints solution on the command line
-- `-o` `[file path]` - saves solution in file specified in `[file path]`
 
 ### Greedy - Optional arguments:
 - `-sort` `[sort mode]`, where `[sort mode]` can be:
