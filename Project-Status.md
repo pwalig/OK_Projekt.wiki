@@ -11,3 +11,4 @@ project in development
 - Heuristics
 - Multi threading
 - GPU support
+For detailed to do see [issues](https://github.com/pwalig/OK_Projekt/issues).
