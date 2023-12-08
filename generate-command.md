@@ -26,3 +26,195 @@ program call with `generate` command:
   - `connected`
   - `ignore`
 - `-` `[]`
+
+## Example Output
+``` packaged_problem_0.json
+{
+    "cycle_guarantee": "no-guarantees",
+    "directed": true,
+    "items": [
+        {
+            "connections": [
+                13
+            ],
+            "value": 6,
+            "weights": [
+                3
+            ]
+        },
+        {
+            "connections": [
+                0,
+                2,
+                3,
+                4,
+                16
+            ],
+            "value": 5,
+            "weights": [
+                7
+            ]
+        },
+        {
+            "connections": [
+                0,
+                1,
+                3,
+                15,
+                17
+            ],
+            "value": 7,
+            "weights": [
+                4
+            ]
+        },
+        {
+            "connections": [
+                1,
+                6,
+                17
+            ],
+            "value": 2,
+            "weights": [
+                9
+            ]
+        },
+        {
+            "connections": [
+                0,
+                5
+            ],
+            "value": 9,
+            "weights": [
+                8
+            ]
+        },
+        {
+            "connections": [
+                9
+            ],
+            "value": 7,
+            "weights": [
+                4
+            ]
+        },
+        {
+            "connections": [],
+            "value": 9,
+            "weights": [
+                4
+            ]
+        },
+        {
+            "connections": [
+                0
+            ],
+            "value": 2,
+            "weights": [
+                8
+            ]
+        },
+        {
+            "connections": [
+                7,
+                12
+            ],
+            "value": 4,
+            "weights": [
+                9
+            ]
+        },
+        {
+            "connections": [
+                4,
+                5,
+                7,
+                10,
+                17
+            ],
+            "value": 9,
+            "weights": [
+                9
+            ]
+        },
+        {
+            "connections": [
+                12
+            ],
+            "value": 0,
+            "weights": [
+                1
+            ]
+        },
+        {
+            "connections": [
+                3
+            ],
+            "value": 0,
+            "weights": [
+                8
+            ]
+        },
+        {
+            "connections": [
+                2
+            ],
+            "value": 5,
+            "weights": [
+                5
+            ]
+        },
+        {
+            "connections": [
+                2,
+                4,
+                11
+            ],
+            "value": 8,
+            "weights": [
+                2
+            ]
+        },
+        {
+            "connections": [],
+            "value": 1,
+            "weights": [
+                0
+            ]
+        },
+        {
+            "connections": [
+                10,
+                17
+            ],
+            "value": 7,
+            "weights": [
+                7
+            ]
+        },
+        {
+            "connections": [
+                7,
+                8
+            ],
+            "value": 5,
+            "weights": [
+                9
+            ]
+        },
+        {
+            "connections": [],
+            "value": 0,
+            "weights": [
+                4
+            ]
+        }
+    ],
+    "knapsack_sizes": [
+        18
+    ],
+    "known_optimum": 30,
+    "structure_to_find": "path",
+    "weight_treatment": "respect-all"
+}
+```
