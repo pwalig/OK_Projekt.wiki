@@ -2,7 +2,7 @@
 
 program call:
 
-`./knapsack-solver.exe  [command]  [positional arguments]  [optional arguments]`
+`./knapsack-solver.exe`  `[command]`  `[positional arguments]`  `[optional arguments]`
 
 `[command]` can be one of the following:
 - [print](https://github.com/pwalig/OK_Projekt/wiki/print-command)
