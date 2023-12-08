@@ -1,6 +1,6 @@
 # Solve
 
-knapsack-solver.exe [file path] [algorithm] <optional arguments>
+knapsack-solver.exe [file path] [algorithm] [optional arguments]
 
 ## Positional Arguments:
 - [file path]
@@ -8,7 +8,7 @@ knapsack-solver.exe [file path] [algorithm] <optional arguments>
 
 ## Optional Arguments:
 - -p - prints solution on the command line
-- -o <file path> - saves solution in file specified in <file path>
+- -o [file path] - saves solution in file specified in [file path]
 
 ## Available algorithms
 - greedy
@@ -16,6 +16,9 @@ knapsack-solver.exe [file path] [algorithm] <optional arguments>
 - branch-and-bound
 
 ## Greedy - Optional arguments:
-- -sort <sort mode>
+- -sort [sort mode], where [sort mode] can be:
   - value/weight
   - value
+  - weight
+  - random
+  - dont-sort
