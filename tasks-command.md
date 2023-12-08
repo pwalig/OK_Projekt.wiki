@@ -14,7 +14,9 @@ program call with `print` command:
 ## JSON File
 JSON file has to be written in specific notation:
 
-```
+
+### Example JSON file
+``` tasks.json
 {
     "commands" : [
         {
