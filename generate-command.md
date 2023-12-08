@@ -1,14 +1,17 @@
 # Generate
 
-### Call
+## Functionality
+Creates a folder specified by `[directory path]`, populates it with *batch-info.json* file and subfolder *problems/*. Generates *packaged_problem_X.json* files each containing an instance of knapsack problem.
+
+## Call
 program call with `generate` command:
 
 `./knapsack-solver.exe`  `generate`  `[directory path]`  `[optional arguments]`
 
-### Arguments
+## Arguments
 `[directory path]` - full path to .json file containing problem
 
-### Optional Arguments:
+## Optional Arguments:
 - `-batch` `[amount]` - use batch generate
 - `-isize` `[instance size]`
 - `-subk` `[sub knapsacks]`
