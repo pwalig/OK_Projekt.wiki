@@ -5,8 +5,6 @@ Project aims to be a solver for multiple Knapsack Problem variants.
 > [!NOTE]
 > Wiki is under construction.
 
-- [Project Summary](https://github.com/pwalig/OK_Projekt/wiki/Project-Summary)
-
 ### Links
 - [pw20we home](https://pw20we.cs.put.poznan.pl/doku.php?id=start)
 - [pw20we OK](https://pw20we.cs.put.poznan.pl/doku.php?id=ok:optymalizacja_kombinatoryczna)
