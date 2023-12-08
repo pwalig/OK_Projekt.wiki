@@ -30,7 +30,7 @@ program call with `generate` command:
 ## Example Output
 for following program call:
 
-`./knapsack-solver.exe`  `generate` `./packaged_problem_0.json` `-isize` `18` `-subk` `1`  `-maxks`, `25` `-maxv` `10` `-maxw` `10` `-cd` `0.1` `-structure` `path`
+`./knapsack-solver.exe`  `generate` `./packaged_problem_0.json` `-isize` `18` `-subk` `1` `-maxks` `25` `-maxv` `10` `-maxw` `10` `-cd` `0.1` `-structure` `path`
 
 Program would respond by reating a file named `packaged_problem_0.json` in programs directory with following contents.
 
