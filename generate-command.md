@@ -1,7 +1,7 @@
 # Generate
 
 ## Functionality
-Creates a folder specified by `[directory path]`, populates it with *batch-info.json* file and subfolder *problems/*. Generates *packaged_problem_X.json* files each containing an instance of knapsack problem.
+Creates a folder specified by `[directory path]`, populates it with *batch-info.json* file and subfolder *problems/*. Generates *packaged_problem_X.json* files within *problems/* subfolder each containing an instance of knapsack problem.
 
 ## Call
 program call with `generate` command:
