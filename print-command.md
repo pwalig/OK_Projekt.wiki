@@ -1,12 +1,12 @@
 # Print
 
-### Functionality
+## Functionality
 Prints `[text]` on console.
 
-### Call
+## Call
 program call with `print` command:
 
 `./knapsack-solver.exe`  `print`  `[text]`
 
-### Arguments
+## Arguments
 `[text]` - text that will be printed on console.
