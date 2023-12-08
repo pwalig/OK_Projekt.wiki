@@ -1,5 +1,8 @@
 # Solve
 
+## Functionality
+Solves knapsack problems contained in `[file path]` .json file with specified `[algorithm]`.
+
 ## Call
 program call with `solve` command:
 
