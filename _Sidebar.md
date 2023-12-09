@@ -10,6 +10,10 @@
 
 ## [Solver Structure](https://github.com/pwalig/OK_Projekt/wiki/Solver-Structure)
 - [solver class](https://github.com/pwalig/OK_Projekt/wiki/solver-class)
+  - [GreedySolver](https://github.com/pwalig/OK_Projekt/wiki/greedy-solver)
+  - [BruteForceSolver](https://github.com/pwalig/OK_Projekt/wiki/brute-force-solver)
+  - [BranchAndBoundSolver](https://github.com/pwalig/OK_Projekt/wiki/branch-and-bound-solver)
+  - [DynamicSolver](https://github.com/pwalig/OK_Projekt/wiki/dynamic-solver)
 
 ## [Project Status](https://github.com/pwalig/OK_Projekt/wiki/Project-Status)
 
