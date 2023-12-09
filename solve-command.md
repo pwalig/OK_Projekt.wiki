@@ -28,6 +28,11 @@ Available algorithms:
   - `tree`
   - `connected-graph`
   - `ignore-connections`
+- `-weight-treatment` `[weight treatment]` - allows to override the problems weight treatment. If chosen treatment is different than one set in the problem file, then file association is removed and optimum is reset. `[weight treatment]` can be one of the following:
+  - `respect-all` - (default)
+  - `ignore-all`
+  - `respect-first-only`
+  - `set-all-to-1`
 
 ### Greedy - Optional arguments:
 - `-single-run`
