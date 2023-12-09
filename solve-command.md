@@ -58,4 +58,4 @@ Available algorithms:
 - `-bf` - bounding function
   - `dynamic`
   - `continous`
-  - `none`
+  - `none` - (default)
