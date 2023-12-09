@@ -20,7 +20,7 @@ program call with `generate` command:
 - `-maxw` `[max item weight]`
 - `-cd` `[connection density]`
 - `-structure` `[structure to find]`, where `[structure to find]` can be one of the following:
-  - `path`
+  - `path` - (default)
   - `cycle`
   - `tree`
   - `connected-graph`
