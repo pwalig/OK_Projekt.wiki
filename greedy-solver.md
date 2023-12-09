@@ -1,5 +1,9 @@
 # Greedy Solver
 
+## Options
+### Fields
+- `Problem::SortMode sort_mode`
+
 ## Public Methods
 ### GreedyUniversal
 #### Declaration
