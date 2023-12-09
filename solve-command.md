@@ -24,7 +24,7 @@ Available algorithms:
 - `-o` `[file path]` - saves solution in file specified in `[file path]`
 
 ### Greedy - Optional arguments:
-- `single-run`
+- `-single-run`
 - `-sort` `[sort mode]`, where `[sort mode]` can be:
   - `value/weight`
   - `value`
