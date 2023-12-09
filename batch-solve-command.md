@@ -22,7 +22,7 @@ Command will create subfolder with solutions as a subfolder in directory specifi
 
 ## Optional arguments
 ### Greedy - Optional arguments:
-- `single-run`
+- `-single-run`
 - `-sort` `[sort mode]`, where `[sort mode]` can be:
   - `value/weight`
   - `value`
