@@ -3,6 +3,9 @@
 ## Functionality
 Prints `[text]` on console.
 
+## Why would you need this?
+`print` command is useful when you run multiple tasks with `tasks` command and you display results of these commands on console. `print` allows you to write some text in between the commands, which can improve redability of the output.
+
 ## Call
 program call with `print` command:
 
