@@ -25,7 +25,11 @@ program call with `generate` command:
   - `tree`
   - `connected-graph`
   - `ignore-connections`
-- `-` `[]`
+- `-weight-treatment` `[weight treatment]`, where `[weight treatment]` can be one of the following:
+  - `respect-all` - (default)
+  - `ignore-all`
+  - `respect-first-only`
+  - `set-all-to-1`
 
 ## Example Output
 for following program call:
