@@ -28,6 +28,7 @@ Available algorithms:
   - `tree`
   - `connected`
   - `ignore`
+  - If chosen structure is different than one set in the problem file, then file association is removed and optimum is reset.
 
 ### Greedy - Optional arguments:
 - `-single-run`
