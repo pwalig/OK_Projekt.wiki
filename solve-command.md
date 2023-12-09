@@ -27,7 +27,7 @@ Available algorithms:
   - `cycle`
   - `tree`
   - `connected`
-  - `ignore`
+  - `ignore-connections`
 
 ### Greedy - Optional arguments:
 - `-single-run`
