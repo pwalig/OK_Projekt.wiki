@@ -2,6 +2,7 @@
 
 ## Functionality
 Prints `[text]` on console.
+
 `print` responds to `\n`, `\t` and other special characters.
 
 ## Why would you need this?
