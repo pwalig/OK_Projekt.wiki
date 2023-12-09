@@ -1,8 +1,24 @@
 # Greedy Solver
 
 ## Options
+### Full Name
+```c++
+struct knapsack_solver::GreedySolver::Options
+```
 ### Fields
-- `Problem::SortMode sort_mode`
+- Sort Mode
+  - name: `sort_mode`
+  - type: [`knapsack_solver::Problem::SortMode`](https://github.com/pwalig/OK_Projekt/wiki/problem-sort-mode)
+  - function: determines in what order to try adding items to solution
+  - possible values:
+    - `knapsack_solver::Problem::SortMode::VALUE_WEIGHT_RATIO`
+    - `knapsack_solver::Problem::SortMode::VALUE`
+    - `knapsack_solver::Problem::SortMode::WEIGHT`
+    - `knapsack_solver::Problem::SortMode::DONT_SORT`
+    - `knapsack_solver::Problem::SortMode::RANDOM`
+- Multi Run
+  - name: `multi_run`
+  - type: `bool`
 
 ## Public Methods
 ### GreedyUniversal
