@@ -1,7 +1,14 @@
 # Greedy Solver
+```c++
+class knapsack_solver::GreedySolver
+```
+Implementation of greedy algorithm for knapsack problem.
+
+Contents:
+- Options
+- Public Methods
 
 ## Options
-### Full Name
 ```c++
 struct knapsack_solver::GreedySolver::Options
 ```
