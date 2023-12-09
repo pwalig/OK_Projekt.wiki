@@ -219,7 +219,7 @@ Program would respond by reating a file named `packaged_problem_0.json` in progr
     "knapsack_sizes": [
         18
     ],
-    "known_optimum": 30,
+    "optimum": -1,
     "structure_to_find": "path",
     "weight_treatment": "respect-all"
 }
