@@ -24,7 +24,7 @@ program call with `generate` command:
   - `cycle`
   - `tree`
   - `connected`
-  - `ignore`
+  - `ignore-connections`
 - `-` `[]`
 
 ## Example Output
