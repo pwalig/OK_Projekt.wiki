@@ -24,7 +24,7 @@ Command will create subfolder with solutions as a subfolder in directory specifi
 ### Greedy - Optional arguments:
 - `-single-run`
 - `-sort` `[sort mode]`, where `[sort mode]` can be:
-  - `value/weight`
+  - `value/weight` - (default)
   - `value`
   - `weight`
   - `random`
@@ -36,7 +36,7 @@ Command will create subfolder with solutions as a subfolder in directory specifi
 - `-order` - forces specific order of looking through the possible solutions, can be one of the following:
   - `zero-first`
   - `one-first`
-  - `unconstrained`
+  - `unconstrained` - (default)
   - `gray-code`
   - `random`
 
@@ -45,4 +45,4 @@ Command will create subfolder with solutions as a subfolder in directory specifi
 - `-bf` - bounding function
   - `dynamic`
   - `continous`
-  - `none`
+  - `none` - (default)
