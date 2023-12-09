@@ -22,6 +22,7 @@ Command will create subfolder with solutions as a subfolder in directory specifi
 
 ## Optional arguments
 ### Greedy - Optional arguments:
+- `single-run`
 - `-sort` `[sort mode]`, where `[sort mode]` can be:
   - `value/weight`
   - `value`
@@ -33,9 +34,9 @@ Command will create subfolder with solutions as a subfolder in directory specifi
 - `-recursive`
 - `-early`
 - `-order` - forces specific order of looking through the possible solutions, can be one of the following:
-  - `zero`
-  - `one`
-  - `any`
+  - `zero-first`
+  - `one-first`
+  - `unconstrained`
   - `gray-code`
   - `random`
 
