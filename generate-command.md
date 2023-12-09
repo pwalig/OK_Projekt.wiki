@@ -23,7 +23,7 @@ program call with `generate` command:
   - `path`
   - `cycle`
   - `tree`
-  - `connected`
+  - `connected-graph`
   - `ignore-connections`
 - `-` `[]`
 
