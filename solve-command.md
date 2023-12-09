@@ -26,7 +26,7 @@ Available algorithms:
   - `path`
   - `cycle`
   - `tree`
-  - `connected`
+  - `connected-graph`
   - `ignore-connections`
 
 ### Greedy - Optional arguments:
