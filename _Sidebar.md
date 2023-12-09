@@ -8,6 +8,9 @@
   - [`batch-solve`](https://github.com/pwalig/OK_Projekt/wiki/batch-solve-command)
   - [`tasks`](https://github.com/pwalig/OK_Projekt/wiki/tasks-command)
 
+## [Solver Structure](https://github.com/pwalig/OK_Projekt/wiki/Solver-Structure)
+- [solver class](https://github.com/pwalig/OK_Projekt/wiki/solver-class)
+
 ## [Project Status](https://github.com/pwalig/OK_Projekt/wiki/Project-Status)
 
 ## [Creating Wiki Help](https://github.com/pwalig/OK_Projekt/wiki/Creating-Wiki-Help)
