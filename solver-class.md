@@ -22,3 +22,6 @@ class [Name]Solver{
 
 ## Implemented Solvers
 - [GreedySolver](https://github.com/pwalig/OK_Projekt/wiki/greedy-solver)
+- [BruteForceSolver](https://github.com/pwalig/OK_Projekt/wiki/brute-force-solver)
+- [BranchAndBoundSolver](https://github.com/pwalig/OK_Projekt/wiki/branch-and-bound-solver)
+- [DynamicSolver](https://github.com/pwalig/OK_Projekt/wiki/dynamic-solver)
