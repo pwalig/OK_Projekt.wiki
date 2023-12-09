@@ -22,14 +22,12 @@ Available algorithms:
 ## Optional Arguments:
 - `-p` - prints solution on the command line
 - `-o` `[file path]` - saves solution in file specified in `[file path]`
-- `-structure` `[structure to find]` - allows to override the problems structure to find. `[structure to find]` can be one of the following:
+- `-structure` `[structure to find]` - allows to override the problems structure to find. If chosen structure is different than one set in the problem file, then file association is removed and optimum is reset. `[structure to find]` can be one of the following:
   - `path`
   - `cycle`
   - `tree`
   - `connected`
   - `ignore`
-
-If chosen structure is different than one set in the problem file, then file association is removed and optimum is reset.
 
 ### Greedy - Optional arguments:
 - `-single-run`
