@@ -23,7 +23,11 @@ Available algorithms:
 - `-p` - prints solution on the command line
 - `-o` `[file path]` - saves solution in file specified in `[file path]`
 - `-structure` `[structure to find]` - allows to override the problems structure to find. `[structure to find]` can be one of the following:
-  - `-path`
+  - `path`
+  - `cycle`
+  - `tree`
+  - `connected`
+  - `ignore`
 
 ### Greedy - Optional arguments:
 - `-single-run`
