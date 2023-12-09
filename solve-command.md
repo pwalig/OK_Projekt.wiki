@@ -35,9 +35,9 @@ Available algorithms:
 - `-recursive`
 - `-early`
 - `-order` - forces specific order of looking through the possible solutions, can be one of the following:
-  - `zero`
-  - `one`
-  - `any`
+  - `zero-first`
+  - `one-first`
+  - `unconstrained`
   - `gray-code`
   - `random`
 
