@@ -7,6 +7,13 @@
   - [`solve`](https://github.com/pwalig/OK_Projekt/wiki/solve-command)
   - [`batch-solve`](https://github.com/pwalig/OK_Projekt/wiki/batch-solve-command)
   - [`tasks`](https://github.com/pwalig/OK_Projekt/wiki/tasks-command)
+- [algorithm specific command arguments](https://github.com/pwalig/OK_Projekt/wiki/algorithm-specific-command-arguments)
+  - [`greedy`](https://github.com/pwalig/OK_Projekt/wiki/greedy-command)
+  - [`grasp`](https://github.com/pwalig/OK_Projekt/wiki/grasp-command)
+  - [`greedy-heuristic-search`](https://github.com/pwalig/OK_Projekt/wiki/greedy-heuristic-search-command)
+  - [`brute-force`](https://github.com/pwalig/OK_Projekt/wiki/brute-force-command)
+  - [`branch-and-bound`](https://github.com/pwalig/OK_Projekt/wiki/branch-and-bound-command)
+  - [`dynamic`](https://github.com/pwalig/OK_Projekt/wiki/dynamic-command)
 
 ## [Solver Structure](https://github.com/pwalig/OK_Projekt/wiki/Solver-Structure)
 - [solver class](https://github.com/pwalig/OK_Projekt/wiki/solver-class)
