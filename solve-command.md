@@ -61,8 +61,8 @@ Available algorithms:
   - `continous`
   - `none` - (default)
 
-### Greedy - Optional arguments:
-- `-coverage` `[coverage %]` - the % of valid moves to discover in each DFS call, has to be a in range (0.0, 1.0], if set to 0.0 or below, solver will output empty answer. If set above 1.0 solver will treat it as if it was set to 1.0.
+### Greedy Heuristic Search - Optional arguments:
+- `-coverage` `[coverage]` - the percentage of valid moves to discover in each DFS call, has to be a in range (0.0, 1.0], if set to 0.0 or below, solver will output empty answer. If set above 1.0 solver will treat it as if it was set to 1.0.
 - `-sort` `[sort mode]`, where `[sort mode]` can be:
   - `value/weight` - (default)
   - `value`
