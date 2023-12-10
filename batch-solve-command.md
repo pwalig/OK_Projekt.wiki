@@ -14,7 +14,7 @@ program call with `batch-solve` command:
 `[algorithm]` - algorithm with which to solve the problems.
 
 Available algorithms:
-- `greedy`
+- [`greedy`](https://github.com/pwalig/OK_Projekt/wiki/batch-solve-command)
 - `brute-force`
 - `branch-and-bound`
 
