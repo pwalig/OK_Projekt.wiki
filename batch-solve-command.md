@@ -14,9 +14,12 @@ program call with `batch-solve` command:
 `[algorithm]` - algorithm with which to solve the problems.
 
 Available algorithms:
-- [`greedy`](https://github.com/pwalig/OK_Projekt/wiki/batch-solve-command)
-- `brute-force`
-- `branch-and-bound`
+  - [`greedy`](https://github.com/pwalig/OK_Projekt/wiki/greedy-command)
+  - [`grasp`](https://github.com/pwalig/OK_Projekt/wiki/grasp-command)
+  - [`greedy-heuristic-search`](https://github.com/pwalig/OK_Projekt/wiki/greedy-heuristic-search-command)
+  - [`brute-force`](https://github.com/pwalig/OK_Projekt/wiki/brute-force-command)
+  - [`branch-and-bound`](https://github.com/pwalig/OK_Projekt/wiki/branch-and-bound-command)
+  - [`dynamic`](https://github.com/pwalig/OK_Projekt/wiki/dynamic-command)
 
 Command will create subfolder with solutions as a subfolder in directory specified by `[directory path]`.
 
