@@ -1,6 +1,6 @@
 # Solver Class
 
-## Generic Scheme
+## Generic Declatation
 ```c++
 namespace knapsack_solver{
 
@@ -9,10 +9,14 @@ class Solver{
     Solver() = delete;
 
     struct Options{
+
         // fields
+
         Options() = default;
         explicit Options(std::vector<std::string> & args);
     };
+
+    // Solver specific methods
 
     static PackagedSolution Solve(PackagedProblem & problem, const Options & options);
     static std::string GetAlgorithmName(const Options & options);
