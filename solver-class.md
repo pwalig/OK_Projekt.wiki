@@ -17,6 +17,7 @@ class Solver{
     };
 
     // Solver specific methods
+    Solution Algorithm(PackagedProblem & problem, const Options & options);
 
     static PackagedSolution Solve(PackagedProblem & problem, const Options & options);
     static std::string GetAlgorithmName(const Options & options);
