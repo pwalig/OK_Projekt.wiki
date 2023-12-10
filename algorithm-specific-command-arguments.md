@@ -1,4 +1,4 @@
-# Algorithm specific command argumets
+# Algorithm specific command arguments
 ## Greedy:
 - `-single-run`
 - `-sort` `[sort mode]`, where `[sort mode]` can be:
@@ -46,3 +46,6 @@
   - `weight`
   - `random`
   - `dont-sort`
+
+## Dynamic:
+takes no arguments
