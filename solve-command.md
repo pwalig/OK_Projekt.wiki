@@ -54,7 +54,8 @@ Available algorithms:
   - `random`
 
 ### Branch and Bound - Optional arguments:
-- `-early` - checks item fit before DFS call, late by default
+- `-early` - checks item fit before DFS call
+- `-late` - check item fit in DFS call - (default)
 - `-bf` - bounding function
   - `dynamic`
   - `continous`
