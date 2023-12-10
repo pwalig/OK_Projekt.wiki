@@ -22,6 +22,23 @@ class Solver{
 }
 ```
 
+## Solve method
+```c++
+PackagedSolution Solver::Solve(PackagedProblem & problem, const Options & options){
+    PackagedSolution ps;
+    
+    // run with time measure
+    std::chrono::steady_clock::time_point start, end;
+    start = std::chrono::steady_clock::now();
+    ps.solution = // Specific solve function call
+    end = std::chrono::steady_clock::now();
+    const std::chrono::duration<double> elapsed_seconds{end - start};
+    ps.solve_time = std::chrono::duration<double>(elapsed_seconds).count();
+
+    return ps;
+}
+```
+
 ## Implemented Solvers
 - [GreedySolver](https://github.com/pwalig/OK_Projekt/wiki/greedy-solver)
 - [BruteForceSolver](https://github.com/pwalig/OK_Projekt/wiki/brute-force-solver)
