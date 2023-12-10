@@ -25,3 +25,4 @@ class Solver{
 - [BruteForceSolver](https://github.com/pwalig/OK_Projekt/wiki/brute-force-solver)
 - [BranchAndBoundSolver](https://github.com/pwalig/OK_Projekt/wiki/branch-and-bound-solver)
 - [DynamicSolver](https://github.com/pwalig/OK_Projekt/wiki/dynamic-solver)
+- [GreedyHeuristicSearchSolver](https://github.com/pwalig/OK_Projekt/wiki/greedy-heuristic-search-solver)
