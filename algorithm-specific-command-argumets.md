@@ -36,3 +36,13 @@
   - `weight`
   - `random`
   - `dont-sort`
+
+## GRASP:
+- `-iterations` `[iterations]` - the amount of grasp findings to choose the best from
+- `-coverage` `[coverage]` - multiplied by 2^instance size gives iterations (see above)
+- `-sort` `[sort mode]`, where `[sort mode]` can be:
+  - `value/weight` - (default)
+  - `value`
+  - `weight`
+  - `random`
+  - `dont-sort`
