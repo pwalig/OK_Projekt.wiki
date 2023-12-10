@@ -28,7 +28,7 @@ class Solver{
 ```
 
 ## Solve method
-Solve method should select Solver specific method 
+`Solve` method should select apropriate `Algorithm` if has many of them and call it:
 ```c++
 PackagedSolution Solver::Solve(PackagedProblem & problem, const Options & options){
     PackagedSolution ps;
