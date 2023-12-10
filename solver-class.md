@@ -17,7 +17,7 @@ class Solver{
     };
 
     // Solver specific methods
-    Solution Algorithm(PackagedProblem & problem, const Options & options);
+    static Solution Algorithm(PackagedProblem & problem, const Options & options);
 
     static PackagedSolution Solve(PackagedProblem & problem, const Options & options);
     static std::string GetAlgorithmName(const Options & options);
@@ -36,7 +36,7 @@ PackagedSolution Solver::Solve(PackagedProblem & problem, const Options & option
     // run with time measure
     std::chrono::steady_clock::time_point start, end;
     start = std::chrono::steady_clock::now();
-    ps.solution = // Specific solve function call
+    ps.solution = Algorithm(problem, options);
     end = std::chrono::steady_clock::now();
     const std::chrono::duration<double> elapsed_seconds{end - start};
     ps.solve_time = std::chrono::duration<double>(elapsed_seconds).count();
