@@ -2,7 +2,7 @@
 
 ## Generic Scheme
 ```c++
-using namespace knapsack_solver;
+namespace knapsack_solver{
 
 class Solver{
     public:
@@ -18,6 +18,8 @@ class Solver{
     static std::string GetAlgorithmName(const Options & options);
     static bool expect_perfection;
 };
+
+}
 ```
 
 ## Implemented Solvers
