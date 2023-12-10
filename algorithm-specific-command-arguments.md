@@ -1,5 +1,6 @@
 # Algorithm specific command arguments
-## Greedy:
+
+## [`greedy`](https://github.com/pwalig/OK_Projekt/wiki/greedy-command):
 - `-single-run`
 - `-sort` `[sort mode]`, where `[sort mode]` can be:
   - `value/weight` - (default)
@@ -8,7 +9,7 @@
   - `random`
   - `dont-sort`
 
-## Brute Force:
+## [`brute-force`](https://github.com/pwalig/OK_Projekt/wiki/brute-force-command):
 - `-recursive`
 - `-iterative` - (default)
 - `-early` - checks item fit before DFS call
@@ -20,7 +21,7 @@
   - `gray-code`
   - `random`
 
-## Branch and Bound:
+## [`branch-and-bound`](https://github.com/pwalig/OK_Projekt/wiki/branch-and-bound-command):
 - `-early` - checks item fit before DFS call
 - `-late` - check item fit in DFS call - (default)
 - `-bf` - bounding function
@@ -28,7 +29,7 @@
   - `continous`
   - `none` - (default)
 
-## Greedy Heuristic Search:
+## [`greedy-heuristic-search`](https://github.com/pwalig/OK_Projekt/wiki/greedy-heuristic-search-command):
 - `-coverage` `[coverage]` - the percentage of valid moves to discover in each DFS call, has to be a in range (0.0, 1.0], if set to 0.0 or below, solver will output empty answer. If set above 1.0 solver will treat it as if it was set to 1.0.
 - `-sort` `[sort mode]`, where `[sort mode]` can be:
   - `value/weight` - (default)
@@ -37,7 +38,7 @@
   - `random`
   - `dont-sort`
 
-## GRASP:
+## [`grasp`](https://github.com/pwalig/OK_Projekt/wiki/grasp-command):
 - `-iterations` `[iterations]` - the amount of grasp findings to choose the best from
 - `-coverage` `[coverage]` - multiplied by 2^instance size gives iterations (see above)
 - `-sort` `[sort mode]`, where `[sort mode]` can be:
@@ -47,5 +48,5 @@
   - `random`
   - `dont-sort`
 
-## Dynamic:
+## [`dynamic`](https://github.com/pwalig/OK_Projekt/wiki/dynamic-command):
 takes no arguments
