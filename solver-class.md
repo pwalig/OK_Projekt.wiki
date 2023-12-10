@@ -26,7 +26,7 @@ class Solver{
 
 }
 ```
-`Algorithm` can have any name, there can be many of them, but names of other methods have to match.
+`Algorithm` can have any name, can take any other configuration of arguments, there can be many of them, but names of other methods have to match.
 
 ## Solve method
 `Solve` method should select apropriate `Algorithm` if has many of them and call it in following fashion:
