@@ -34,4 +34,4 @@ Available algorithms:
   - `respect-first-only`
   - `set-all-to-1`
 
-for algorithm specific argumets see [algorithm specific command argumets](https://github.com/pwalig/OK_Projekt/wiki/algorithm-specific-command-argumets)
+for algorithm specific argumets see [algorithm specific command argumets](https://github.com/pwalig/OK_Projekt/wiki/algorithm-specific-command-arguments)
