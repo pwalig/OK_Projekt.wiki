@@ -4,9 +4,9 @@
 ```c++
 using namespace knapsack_solver;
 
-class [Name]Solver{
+class Solver{
     public:
-    [Name]Solver() = delete;
+    Solver() = delete;
 
     struct Options{
         // fields
