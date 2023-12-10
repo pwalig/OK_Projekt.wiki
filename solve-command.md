@@ -14,9 +14,12 @@ program call with `solve` command:
 `[algorithm]` - algorithm with which to solve the problem.
 
 Available algorithms:
-- `greedy`
-- `brute-force`
-- `branch-and-bound`
+  - [`greedy`](https://github.com/pwalig/OK_Projekt/wiki/greedy-command)
+  - [`grasp`](https://github.com/pwalig/OK_Projekt/wiki/grasp-command)
+  - [`greedy-heuristic-search`](https://github.com/pwalig/OK_Projekt/wiki/greedy-heuristic-search-command)
+  - [`brute-force`](https://github.com/pwalig/OK_Projekt/wiki/brute-force-command)
+  - [`branch-and-bound`](https://github.com/pwalig/OK_Projekt/wiki/branch-and-bound-command)
+  - [`dynamic`](https://github.com/pwalig/OK_Projekt/wiki/dynamic-command)
 
 
 ## Optional Arguments:
