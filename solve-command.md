@@ -45,7 +45,9 @@ Available algorithms:
 
 ### Brute Force - Optional arguments:
 - `-recursive`
-- `-early`
+- `-iterative` - (default)
+- `-early` - checks item fit before DFS call
+- `-late` - check item fit in DFS call - (default)
 - `-order` - forces specific order of looking through the possible solutions, can be one of the following:
   - `zero-first`
   - `one-first`
