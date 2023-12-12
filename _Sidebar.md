@@ -21,6 +21,7 @@
   - [BruteForceSolver](https://github.com/pwalig/OK_Projekt/wiki/brute-force-solver)
   - [BranchAndBoundSolver](https://github.com/pwalig/OK_Projekt/wiki/branch-and-bound-solver)
   - [DynamicSolver](https://github.com/pwalig/OK_Projekt/wiki/dynamic-solver)
+- [options struct](https://github.com/pwalig/OK_Projekt/wiki/options-struct)
 
 ## [Project Status](https://github.com/pwalig/OK_Projekt/wiki/Project-Status)
 
