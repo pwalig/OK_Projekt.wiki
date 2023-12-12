@@ -5,4 +5,5 @@ Solver is divided into 3 main units:
 - Solver
 - Command Interpreter
 
-## [solver class](https://github.com/pwalig/OK_Projekt/wiki/solver-class)
+## [KnapsackSolver.hpp/cpp](https://github.com/pwalig/OK_Projekt/wiki/knapsack-solver)
+- [solver class](https://github.com/pwalig/OK_Projekt/wiki/solver-class)
