@@ -40,6 +40,7 @@
 ## [`grasp`](https://github.com/pwalig/OK_Projekt/wiki/grasp-command):
 - `-iterations` `[iterations]` - the amount of grasp findings to choose the best from
 - `-coverage` `[coverage]` - multiplied by 2^instance size gives iterations (see above)
+- `chose-from` `[chose from]` - value from 0 to 1 percentage of first best elements to try to add
 - `-sort` `[sort mode]`, where `[sort mode]` can be:
   - `value-weight` - (default)
   - `value`
