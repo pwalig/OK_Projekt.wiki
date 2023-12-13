@@ -1,7 +1,6 @@
 # Algorithm specific command arguments
 
 ## [`greedy`](https://github.com/pwalig/OK_Projekt/wiki/greedy-command):
-- `-single-run`
 - `-sort` `[sort mode]`, where `[sort mode]` can be:
   - `value-weight` - (default)
   - `value`
