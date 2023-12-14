@@ -12,7 +12,7 @@ program call with `generate` command:
 `[directory path]` - full path to .json file containing problem
 
 ## Optional Arguments:
-- `-file` `[file name]` - full path to .json file containing generation settings
+- `-file` `[file name]` - full path to .json file containing [generation settings](https://github.com/pwalig/OK_Projekt/wiki/generation-settings)
 - `-batch` `[amount]` - use batch generate
 - `-isize` `[instance size]`
 - `-subk` `[sub knapsacks]`
