@@ -1,0 +1,4 @@
+# Generation Settings
+
+## JSON
+### Example
