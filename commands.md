@@ -11,6 +11,7 @@ generic program call:
 - [`generate`](https://github.com/pwalig/OK_Projekt/wiki/generate-command)
 - [`solve`](https://github.com/pwalig/OK_Projekt/wiki/solve-command)
 - [`batch-solve`](https://github.com/pwalig/OK_Projekt/wiki/batch-solve-command)
+- [`gather`](https://github.com/pwalig/OK_Projekt/wiki/gather-command)
 - [`tasks`](https://github.com/pwalig/OK_Projekt/wiki/tasks-command)
 
 `[positional arguments]` and `[optional arguments]` are unique to each command.
