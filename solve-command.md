@@ -1,12 +1,12 @@
 # Solve
 
-## Functionality
-Solves knapsack problem contained in `[file path]` .json file with specified `[algorithm]`.
-
 ## Call
 program call with `solve` command:
 
 `./knapsack-solver.exe`  `solve`  `[file path]` `[algorithm]` `[optional arguments]`
+
+## Functionality
+Solves knapsack problem contained in `[file path]` .json file with specified `[algorithm]`.
 
 ## Arguments
 `[file path]` - full path to .json file containing problem
