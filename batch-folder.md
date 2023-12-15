@@ -22,3 +22,13 @@ Batch folders obey following structure:
     - packaged-solution-2.json
     - ...
   - ...
+
+## batch-info.json
+JSON file containing only one field - "amount", describing how many problem files are in the /problems sub-directory.
+
+### Example
+``` batch-info.json
+{
+    "amount": 10
+}
+```
