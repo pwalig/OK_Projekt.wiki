@@ -9,7 +9,7 @@ program call with `gather` command:
 `./knapsack-solver.exe`  `gather`  `[directory path]` `[field name]`
 
 ## Arguments
-`[directory path]` - full path to folder containing algorithm named folders with [*solve-info.json*](https://github.com/pwalig/OK_Projekt/wiki/solve-info-json) files.
+`[directory path]` - path to [*batch folder*](https://github.com/pwalig/OK_Projekt/wiki/batch-folder) containing algorithm named folders with [*solve-info.json*](https://github.com/pwalig/OK_Projekt/wiki/solve-info-json) files.
 
 `[field name]` - which of the elements of [*solve-info.json*](https://github.com/pwalig/OK_Projekt/wiki/solve-info-json) files to gather.
 
