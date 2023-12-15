@@ -17,5 +17,6 @@ Can be one of the following:
   - `average-solve-time`
   - `average-quality`
   - `overall-quality`
+  - `average-max-value`
 
 Command will create file named `[field-name]`.txt in directory specified by `[directory path]`.
