@@ -6,6 +6,7 @@
   - [`generate`](https://github.com/pwalig/OK_Projekt/wiki/generate-command)
   - [`solve`](https://github.com/pwalig/OK_Projekt/wiki/solve-command)
   - [`batch-solve`](https://github.com/pwalig/OK_Projekt/wiki/batch-solve-command)
+  - [`gather`](https://github.com/pwalig/OK_Projekt/wiki/gather-command)
   - [`tasks`](https://github.com/pwalig/OK_Projekt/wiki/tasks-command)
 - [algorithm specific command arguments](https://github.com/pwalig/OK_Projekt/wiki/algorithm-specific-command-arguments)
   - [`greedy`](https://github.com/pwalig/OK_Projekt/wiki/greedy-command)
