@@ -6,7 +6,22 @@
 Project aims to be a solver for multiple Knapsack Problem variants.
 
 ## Usage
-see [commands](https://github.com/pwalig/OK_Projekt/wiki/commands)
+
+### Compilation
+Code can be compiled with any C++ compiler that supports C++17 standard or newer,
+
+Compilation command:
+
+`g++ -std=c++17 -g code/*cpp -o knapsack-solver.exe`
+
+### Running the program
+Program should be run with parameters.
+
+generic program call:
+
+`./knapsack-solver.exe`  `[command]`  `[positional arguments]`  `[optional arguments]`
+
+For specific list of commands and arguments see [commands](https://github.com/pwalig/OK_Projekt/wiki/commands) page.
 
 ## Supported Problems
 - Multi dimentional knapsack problem, but items are given as a graph, where each vertex in the graph is an item to pack. The problem is to find either path, cycle or tree in this graph, that fits in the knapsack and has maximum value.
