@@ -3,21 +3,21 @@
 ## Call
 program call with `generate` command:
 
-`./knapsack-solver.exe`  `generate`  `[directory path]`  `[optional arguments]`
+`./knapsack-solver.exe`  `generate`  `[directory / file path]`  `[optional arguments]`
 
 ## Functionality
-Behaviour of `generate` command is highli dependent on presence of opional argument: `-batch`.
+Behaviour of `generate` command is highly dependent on presence of an opional argument: `-batch`.
 
-If `-batch` argument is **not** present: `generate` creates one *.json* file specified by `[directory path]`
+If `-batch` argument is **not** present: `generate` creates one *.json* file specified by `[directory / file path]`
 
 If `-batch` argument is present: `generate` creates a folder specified by `[directory path]`, populates it with *batch-info.json* file and subfolder *problems/*. Generates *packaged_problem_X.json* files within *problems/* subfolder each containing an instance of knapsack problem. Such folder is called a [*batch folder*](https://github.com/pwalig/OK_Projekt/wiki/batch-folder).
 
 ## Arguments
-`[directory path]` - full path to .json file containing problem
+`[directory / file path]` - full path defining either [*batch folder*](https://github.com/pwalig/OK_Projekt/wiki/batch-folder) or *packaged_problem.json* file depending on `-batch` presence.
 
 ## Optional Arguments:
 - `-file` `[file name]` - full path to .json file containing [generation settings](https://github.com/pwalig/OK_Projekt/wiki/generation-settings)
-- `-batch` `[amount]` - use batch generate
+- `-batch` `[amount]` - use batch generate. `[amount]` - a number of problems to generate.
 - `-isize` `[instance size]`
 - `-subk` `[sub knapsacks]`
 - `-maxks` `[max knapsack size]`
