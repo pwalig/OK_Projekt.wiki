@@ -10,7 +10,7 @@ Behaviour of `generate` command is highly dependent on presence of an opional ar
 
 If `-batch` argument is **not** present: `generate` creates one *.json* file specified by `[directory / file path]`
 
-If `-batch` argument is present: `generate` creates a folder specified by `[directory path]`, populates it with *batch-info.json* file and subfolder *problems/*. Generates *packaged_problem_X.json* files within *problems/* subfolder each containing an instance of knapsack problem. Such folder is called a [*batch folder*](https://github.com/pwalig/OK_Projekt/wiki/batch-folder).
+If `-batch` argument is present: `generate` creates a folder specified by `[directory / file path]`, populates it with *batch-info.json* file and subfolder *problems/*. Generates *packaged_problem_X.json* files within *problems/* subfolder each containing an instance of knapsack problem. Such folder is called a [*batch folder*](https://github.com/pwalig/OK_Projekt/wiki/batch-folder).
 
 ## Arguments
 `[directory / file path]` - full path defining either [*batch folder*](https://github.com/pwalig/OK_Projekt/wiki/batch-folder) or *packaged_problem.json* file depending on `-batch` presence.
