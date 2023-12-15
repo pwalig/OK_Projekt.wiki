@@ -4,7 +4,7 @@
 Code can be compiled with any C++ compiler that supports C++17 standard or newer,
 
 ### Compilation command
-`g++` `-std=c++17` `-g` `code/*cpp` `-o` `knapsack-solver.exe`
+`g++ -std=c++17 -g code/*cpp -o knapsack-solver.exe`
 
 ## Running the program
 Program should be run with parameters.
