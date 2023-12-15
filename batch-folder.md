@@ -4,7 +4,7 @@ Batch folders are directories created by [`generate`](https://github.com/pwalig/
 ## Structure and contents
 Batch folders obey following structure:
 
-    batch-folder
+batch-folder
      /        \
 /problems   batch-info.json
   | | |
