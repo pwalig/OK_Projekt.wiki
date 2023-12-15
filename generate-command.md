@@ -16,7 +16,7 @@ If `-batch` argument is present: `generate` creates a folder specified by `[dire
 `[directory / file path]` - full path defining either [*batch folder*](https://github.com/pwalig/OK_Projekt/wiki/batch-folder) or *packaged_problem.json* file depending on `-batch` presence.
 
 ## Optional Arguments:
-- `-file` `[file name]` - full path to .json file containing [generation settings](https://github.com/pwalig/OK_Projekt/wiki/generation-settings)
+- `-file` `[file name]` - full path to .json file containing [generation settings](https://github.com/pwalig/OK_Projekt/wiki/generation-settings#JSON)
 - `-batch` `[amount]` - use batch generate. `[amount]` - a number of problems to generate.
 - `-isize` `[instance size]`
 - `-subk` `[sub knapsacks]`
