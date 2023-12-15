@@ -9,7 +9,6 @@ Code can be compiled with any C++ compiler that supports C++17 standard or newer
 ## Running the program
 Program should be run with parameters.
 
-## Call
 generic program call:
 
 `./knapsack-solver.exe`  `[command]`  `[positional arguments]`  `[optional arguments]`
