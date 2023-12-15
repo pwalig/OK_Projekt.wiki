@@ -1,12 +1,12 @@
 # Batch Solve
 
-## Functionality
-Solves all knapsack problems located in `[directory path]` at once with specified `[algorithm]`.
-
 ## Call
 program call with `batch-solve` command:
 
 `./knapsack-solver.exe`  `batch-solve`  `[directory path]` `[algorithm]` `[optional arguments]`
+
+## Functionality
+Solves all knapsack problems located in `[directory path]` at once with specified `[algorithm]`.
 
 ## Arguments
 `[directory path]` - full path to folder containing *batch-info.json* file and *problems/* subfolder with .json problem files.
