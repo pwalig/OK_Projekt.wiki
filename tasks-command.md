@@ -1,12 +1,12 @@
 # Tasks
 
-## Functionality
-Performs commands written in .json file.
-
 ## Call
 program call with `print` command:
 
 `./knapsack-solver.exe`  `tasks`  `[file path]`
+
+## Functionality
+Performs commands written in .json file.
 
 ## Arguments
 `[file path]` - full path to .json file containing commands to be performed.
