@@ -4,10 +4,21 @@ Batch folders are directories created by [`generate`](https://github.com/pwalig/
 ## Structure and contents
 Batch folders obey following structure:
 
-batch-folder
-     /        \
-/problems   batch-info.json
-  | | |
-packaged-problem-0.json
-packaged-problem-1.json
-packaged-problem-2.json
+- /batch-folder
+  - batch-info.json
+  - /problems
+    - packaged-problem-0.json
+    - packaged-problem-1.json
+    - packaged-problem-2.json
+    - ...
+  - /algorithm-1
+    - packaged-solution-0.json
+    - packaged-solution-1.json
+    - packaged-solution-2.json
+    - ...
+  - /algorithm-2
+    - packaged-solution-0.json
+    - packaged-solution-1.json
+    - packaged-solution-2.json
+    - ...
+  - ...
