@@ -1,7 +1,7 @@
 # Gather
 
 ## Functionality
-Gathers solve data located in `[directory path]` i files named *solve-info.json*.
+Gathers solve data located in `[directory path]` i files named [*solve-info.json*](https://github.com/pwalig/OK_Projekt/wiki/solve-info-json).
 
 ## Call
 program call with `gather` command:
@@ -9,9 +9,9 @@ program call with `gather` command:
 `./knapsack-solver.exe`  `gather`  `[directory path]` `[field name]`
 
 ## Arguments
-`[directory path]` - full path to folder containing algorithm named folders with solve-info.json files.
+`[directory path]` - full path to folder containing algorithm named folders with [*solve-info.json*](https://github.com/pwalig/OK_Projekt/wiki/solve-info-json) files.
 
-`[field name]` - which of the elements of solve-info.json files to gather.
+`[field name]` - which of the elements of [*solve-info.json*](https://github.com/pwalig/OK_Projekt/wiki/solve-info-json) files to gather.
 
 Can be one of the following:
   - `average-solve-time`
